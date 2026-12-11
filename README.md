@@ -1,21 +1,13 @@
-# QR Directo
+# QuickQR
 
-Convierte un enlace HTTPS en un código QR que puedes descargar como PNG.
+Paste an HTTPS link and generate a scannable QR code locally. Download the PNG to use the code elsewhere.
 
-[Probar la demo](https://juano-labs.juano-xd-gl.chatgpt.site/apps/qr-directo/index.html) · [Ver Juano Labs](https://juano-labs.juano-xd-gl.chatgpt.site/)
+[Try the live demo](https://juano-labs.juano-xd-gl.chatgpt.site/apps/qr-directo/) · [Juano Labs](https://juano-labs.juano-xd-gl.chatgpt.site/)
 
-## Cómo usarlo
+## Run it locally
 
-Pega un enlace HTTPS o pulsa **Probar un ejemplo**. Genera el QR, compruébalo con la cámara y descarga el PNG.
+From this folder, run `python3 -m http.server 8080` and open http://localhost:8080/. No package install or API key is needed.
 
-## Cómo ejecutarlo
+See [the bundled QR library notice](LICENCIA-QR.txt) for third-party license text.
 
-Sirve esta carpeta con cualquier servidor de archivos estáticos y abre index.html. Por ejemplo, ejecuta python -m http.server 8000 desde esta carpeta y abre http://localhost:8000. No hay paso de compilación ni dependencias externas. Si activas GitHub Pages, selecciona la rama principal y la carpeta raíz (/).
-
-## Créditos del generador QR
-
-El código incluido para generar el QR conserva sus avisos de terceros en [LICENCIA-QR.txt](LICENCIA-QR.txt), incluido el aviso MIT de QRCode for JavaScript.
-
-## Juano Labs
-
-[Instagram · @diegx_xd_gl](https://www.instagram.com/diegx_xd_gl/)
+Made something cool? Tag **[@diegx_xd_gl](https://www.instagram.com/diegx_xd_gl/)** on Instagram.
