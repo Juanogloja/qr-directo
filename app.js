@@ -30,7 +30,7 @@ function generate() {
     status.textContent = 'Could not generate a QR code. Try a shorter link.';
   }
 }
-input.addEventListener('input',()=>{ if(!result.hidden) { result.hidden=true; status.textContent='Generate a QR code for the new link.'; } });
+input.addEventListener('input',()=>{ if(input.hasAttribute('aria-invalid') || !result.hidden) { input.removeAttribute('aria-invalid'); result.hidden=true; status.textContent='Generate a QR code for the new link.'; } });
 byId('qr-form').addEventListener('submit',event=>{event.preventDefault();generate();});
 byId('example').addEventListener('click',()=>{input.value='https://example.com/';generate();});
 byId('download').addEventListener('click',()=>{
